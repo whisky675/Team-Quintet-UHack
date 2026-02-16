@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "282991535106",
+    "project_id": "sih2k25-9d0cf",
+    "storage_bucket": "sih2k25-9d0cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282991535106:android:46a34c40ea1aaaa1d0731b",
+        "android_client_info": {
+          "package_name": "com.example.sih_2k25"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2wOQcNSvm_3luYVEpZfFjD_i2aoPdq3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
